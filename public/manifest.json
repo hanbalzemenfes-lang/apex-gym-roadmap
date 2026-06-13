@@ -1,0 +1,24 @@
+{
+  "name": "Apex Gym Roadmap & Tracker",
+  "short_name": "Apex Gym",
+  "description": "Track workout milestones, personalized custom plans, real-time health metrics, meal plans, equipment barcode logs, and an AI Gym Coach.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/src/assets/images/launcher_icon_1781310408939.jpg",
+      "type": "image/jpeg",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "/src/assets/images/launcher_icon_1781310408939.jpg",
+      "type": "image/jpeg",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "appId": "com.apex.gym",
+  "appName": "Apex Fitness",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https",
+    "iosScheme": "https"
+  }
+}

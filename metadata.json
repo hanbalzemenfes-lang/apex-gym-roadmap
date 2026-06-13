@@ -1,0 +1,6 @@
+{
+  "name": "Gym Roadmap and Tracker",
+  "description": "Track workout milestones, personalized custom plans, real-time health metrics, meal plans, equipment barcode logs, and an AI Gym Coach.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

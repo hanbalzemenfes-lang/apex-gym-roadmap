@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Apex Gym Roadmap & Tracker</title>
+    
+    <!-- Progressive Web App manifest and branding icons -->
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="apple-touch-icon" href="/src/assets/images/launcher_icon_1781310408939.jpg" />
+    
+    <!-- Apple standalone mobile application tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Apex Gym" />
+    
+    <!-- Theme context controls matching black zinc-950 UI -->
+    <meta name="theme-color" content="#09090b" />
+    <meta name="mobile-web-app-capable" content="yes" />
+  </head>
+  <body class="bg-zinc-950 text-white select-none">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("/sw.js")
+            .then((reg) => console.log("Offline Service Worker Registered successfully:", reg.scope))
+            .catch((err) => console.error("Service worker registration failed:", err));
+        });
+      }
+    </script>
+  </body>
+</html>
+
